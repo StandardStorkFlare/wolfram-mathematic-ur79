@@ -1,4 +1,4 @@
-# 
+# Wolfram Mathematica for PC | Wolfram Mathematica for Windows smart Extension: signal-processing & simulation is the best Wolfram Mathematica for PC | Wolfram Mathematica for
 
 
 
